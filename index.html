@@ -16,7 +16,7 @@
     a-scene{position:fixed!important;top:0;left:0;width:100%!important;height:100%!important}
     
     #loading, #start-screen, #err {
-      position:fixed;inset:0;z-index:9999;background:#fbf7ec;
+      position:fixed;inset:0;z-index:9999;background:#faf7f0;
       display:flex;flex-direction:column;align-items:center;justify-content:center;
       text-align:center;padding:2rem;transition:opacity .5s
     }
@@ -25,32 +25,31 @@
     #start-screen { display:none; z-index:10000; }
     #start-btn {
       padding:16px 36px; border-radius:30px; border:none; margin-top:20px;
-      background:linear-gradient(135deg,#b8892c,#e6c765); color:#fff;
+      background:linear-gradient(135deg,#c9a227,#f0d27a); color:#241f14;
       font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700;
-      cursor:pointer; box-shadow:0 6px 24px rgba(184,137,44,.35);
+      cursor:pointer; box-shadow:0 6px 24px rgba(201,162,39,.4);
       animation: pulseBtn 2s infinite;
     }
     @keyframes pulseBtn{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}
 
     .brand{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;
-      background:linear-gradient(135deg,#b8892c,#e6c765);
+      background:linear-gradient(135deg,#b8892b,#f0d27a);
       -webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
-    .tag{font-size:0.78rem;color:#9c8a5a;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2rem}
-    .spin{width:44px;height:44px;border:3px solid #e8dfc4;border-top-color:#b8892c;
+    .tag{font-size:0.78rem;color:#8a7f63;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2rem}
+    .spin{width:44px;height:44px;border:3px solid #e6d9ae;border-top-color:#c9a227;
       border-radius:50%;animation:sp .7s linear infinite;margin:0 auto 1rem}
     @keyframes sp{to{transform:rotate(360deg)}}
-    #load-txt{font-size:0.85rem;color:#9c8a5a}
+    #load-txt{font-size:0.85rem;color:#8a7f63}
     
-    #err{display:none;color:#2b2410;z-index:10001;}
+    #err{display:none;color:#241f14;z-index:10001;}
     #err.show{display:flex}
     #err-title{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:700;margin-bottom:8px}
-    #err-msg{font-size:0.88rem;color:#9c8a5a;line-height:1.7;max-width:300px}
+    #err-msg{font-size:0.88rem;color:#8a7f63;line-height:1.7;max-width:300px}
 
     #brand-corner{
       position:fixed;top:1rem;left:1rem;z-index:100;
       font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;
-      background:linear-gradient(135deg,#b8892c,#e6c765);
-      -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      color:#f0d27a;text-shadow:0 1px 4px rgba(0,0,0,.6);
       display:none;pointer-events:none
     }
     #hint{
@@ -59,17 +58,17 @@
       background:linear-gradient(transparent,rgba(0,0,0,.8));
       display:none;pointer-events:none; transition:opacity 0.3s;
     }
-    .pulse{width:54px;height:54px;border:2px solid rgba(184,137,44,.6);
+    .pulse{width:54px;height:54px;border:2px solid rgba(240,210,122,.8);
       border-radius:50%;margin:0 auto 12px;animation:pulse 1.6s ease-out infinite}
     @keyframes pulse{0%{transform:scale(1);opacity:1}100%{transform:scale(1.7);opacity:0}}
     .h1{font-size:0.9rem;color:rgba(255,255,255,.85);font-weight:500;margin-bottom:4px}
     .h2{font-size:0.75rem;color:rgba(255,255,255,.45)}
     #banner{
       position:fixed;top:1rem;left:50%;transform:translateX(-50%);
-      background:linear-gradient(135deg,#b8892c,#e6c765);
+      background:linear-gradient(135deg,#c9a227,#f0d27a);
       padding:8px 22px;border-radius:30px;font-size:0.82rem;
-      font-weight:600;z-index:100;display:none;color:#fff;
-      white-space:nowrap;box-shadow:0 4px 24px rgba(184,137,44,.45)
+      font-weight:600;z-index:100;display:none;color:#241f14;
+      white-space:nowrap;box-shadow:0 4px 24px rgba(201,162,39,.5)
     }
   </style>
 
@@ -120,7 +119,7 @@
 <div id="start-screen">
   <div class="brand">MANI FRAMES</div>
   <div class="tag">Ready to Experience</div>
-  <div style="color:#9c8a5a; font-size: 0.9rem; margin-bottom:10px;">Turn your volume up!</div>
+  <div style="color:#6b6b82; font-size: 0.9rem; margin-bottom:10px;">Turn your volume up!</div>
   <button id="start-btn">Tap to Start AR ✨</button>
 </div>
 

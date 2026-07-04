@@ -11,4 +11,4 @@ const firebaseConfig = {
 
 const IMGBB_API_KEY = "4c8a72abb36aabd91f28b2c5ce1859fa";
 const CLOUDINARY_CLOUD = "i72nf0qy";
-const CLOUDINARY_PRESET = "snapandwrap_videos";
+const CLOUDINARY_PRESET = "video frame1";
